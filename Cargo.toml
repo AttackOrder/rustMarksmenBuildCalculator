@@ -1,0 +1,10 @@
+[package]
+name = "rust-marksmen-build-calculator"
+version = "0.1.0"
+edition = "2021"
+description = "Calculates optimal 3-item and 6/7-item core builds for League of Legends marksmen, modeling item passives, actives, runes, and champion kits."
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
